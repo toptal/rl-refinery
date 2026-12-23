@@ -1,0 +1,14 @@
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rl-refinery"
+version = "0.0.1.dev0"
+description = "Temporary TestPyPI trusted-publisher smoke test for RL-Refinery"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rl_refinery"]
